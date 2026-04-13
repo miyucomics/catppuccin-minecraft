@@ -1,0 +1,27 @@
+{
+	"targets": [
+		"swap"
+	],
+	"passes": [
+		{
+			"name": "catppuccin",
+			"intarget": "minecraft:main",
+			"outtarget": "swap",
+			"uniforms": [],
+			"auxtargets": [
+				{
+					"name": "LookupSampler",
+					"id": "lut",
+					"width": 2744,
+					"height": 2744,
+					"bilinear": false
+				}
+			]
+		},
+		{
+			"name": "blit",
+			"intarget": "swap",
+			"outtarget": "minecraft:main"
+		}
+	]
+}

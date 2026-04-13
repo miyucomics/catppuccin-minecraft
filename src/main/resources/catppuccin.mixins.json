@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "miyucomics.catppuccin.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"GameRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

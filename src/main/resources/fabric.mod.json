@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "catppuccin",
+	"version": "${version}",
+	"name": "Catppuccin Minecraft",
+	"description": "Soothing pastel theme for Minecraft!",
+	"authors": [
+		"miyucomics"
+	],
+	"contact": {
+		"homepage": "https://github.com/miyucomics/catppuccin-minecraft",
+		"sources": "https://github.com/miyucomics/catppuccin-minecraft"
+	},
+	"license": "MIT",
+	"icon": "assets/catppuccin/icon.png",
+	"environment": "*",
+	"entrypoints": {},
+	"mixins": [
+		"catppuccin.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
